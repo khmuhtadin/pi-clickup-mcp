@@ -1,6 +1,6 @@
 {
   "name": "@khmuhtadin/pi-clickup-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Pi extension that bridges pi to the official ClickUp remote MCP server.",
   "private": false,
   "homepage": "https://github.com/khmuhtadin/pi-clickup-mcp#readme",
